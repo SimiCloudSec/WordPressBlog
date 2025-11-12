@@ -27,7 +27,7 @@ define( 'DB_NAME', 'wordpress_db' );
 define( 'DB_USER', 'admin' );
 
 /** MySQL database password */
-define( 'DB_PASSWORD', 'Alienpython1_' );
+define( 'DB_PASSWORD', 'Alienpython123' );
 
 /** MySQL hostname */
 define( 'DB_HOST', 'wordprressinstance.c89kycay8m25.us-east-1.rds.amazonaws.com' );
